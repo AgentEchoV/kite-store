@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #16283a;
+  --color-mist: #e8f0f3;
+  --color-sand: #ead9b2;
+  --color-wet-sand: #d6c090;
+  --color-ripstop: #d5341f;
+  --color-cobalt: #2348c4;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-head), ui-sans-serif, system-ui, sans-serif;
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: var(--color-mist); color: var(--color-ink); }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--color-cobalt); outline-offset: 3px; border-radius: 4px; }
+  button:not(:disabled), summary, label:has(input), select { cursor: pointer; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* Home page sky. Before the script runs the kites already hang where they belong. */
+.sky { container-type: size; }
+.sky-kite {
+  position: absolute; left: 0; top: 0; aspect-ratio: 1;
+  transform: translate(calc(var(--xn) * 1cqw), calc(var(--yn) * 1cqh)) translate(-50%, -50%);
+  will-change: transform;
+}
+@media (min-width: 48rem) {
+  .sky-kite { transform: translate(calc(var(--xw) * 1cqw), calc(var(--yw) * 1cqh)) translate(-50%, -50%); }
+}
+.sky:not([data-live]) svg[aria-hidden] [data-person] { opacity: 0; }
+
+@layer components {
+/* Wind slider: a line with a small kite as the handle. */
+.wind { appearance: none; display: block; width: 100%; height: 2.75rem; background: none; cursor: grab; }
+.wind:active { cursor: grabbing; }
+.wind::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: var(--color-ink); }
+.wind::-moz-range-track { height: 4px; border-radius: 2px; background: var(--color-ink); }
+.wind::-webkit-slider-thumb {
+  appearance: none; width: 30px; height: 38px; margin-top: -17px; border: 0;
+  background: var(--color-ripstop); clip-path: polygon(50% 0, 100% 40%, 50% 100%, 0 40%);
+}
+.wind::-moz-range-thumb {
+  width: 30px; height: 38px; border: 0; border-radius: 0;
+  background: var(--color-ripstop); clip-path: polygon(50% 0, 100% 40%, 50% 100%, 0 40%);
+}
+}
+
+.badge { animation: pop .3s ease-out; }
+@keyframes pop { 0% { transform: scale(.6); } 70% { transform: scale(1.15); } }
+
+/* Frame drawing: the same kite without its cloth. */
+.plan :is(path, rect, circle) { fill: transparent !important; stroke: #d8edf6 !important; stroke-opacity: .9 !important; }
+.plan [fill="url(#ripstop)"], .plan [opacity] { display: none; }
+
+/* Filters are folded on small screens and always open next to the list on large ones. */
+@media (min-width: 64rem) {
+  .filters::details-content { content-visibility: visible; height: auto; display: block; }
+}
+
+.rise { animation: rise .35s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
