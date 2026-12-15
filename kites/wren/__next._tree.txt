@@ -1,0 +1,7 @@
+:HL["/kite-store/_next/static/chunks/07j3wi_8gbj2x.css","style"]
+:HL["/kite-store/_next/static/media/4497b0bfa7c3cba4-s.p.03x-kc1owbo0-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kite-store/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"wren","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"kites","h":262240,"c":"$Q2"}]]
+0:{"b":"dJF4P6gaiheTJ39MUSbbf","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

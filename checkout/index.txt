@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/kite-store/_next/static/chunks/0kzjmlh3fb8h3.js"
+3:I[30321,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/kite-store/_next/static/chunks/25p4_5scv0oip.js"
+7:I[2971,["$2","$6"],"Header"]
+8:I[22016,["$2","$6"],""]
+9:I[2971,["$2","$6"],"Footer"]
+d:I[74445,["$2","$6"],"CheckoutForm"]
+e:I[97367,["$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+17:I[68027,["$2"],"default",1]
+:HL["/kite-store/_next/static/chunks/07j3wi_8gbj2x.css","style"]
+:HL["/kite-store/_next/static/media/4497b0bfa7c3cba4-s.p.03x-kc1owbo0-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kite-store/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$L7",null,{}],["$","main",null,{"id":"main","className":"min-h-[60vh] pt-10 md:pt-14","children":["$","div",null,{"className":"mx-auto w-full max-w-[82rem] px-5 md:px-10 ","children":["$","$Ld",null,{}]}]}]],[["$","script","script-0",{"src":"/kite-store/_next/static/chunks/25p4_5scv0oip.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"checkout","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","checkout",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kite-store/_next/static/chunks/07j3wi_8gbj2x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/kite-store/_next/static/chunks/0kzjmlh3fb8h3.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"nZZgra_variable izaPfW_variable","children":["$","body",null,{"className":"font-sans antialiased","children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3","children":"Skip to content"}],["$","svg",null,{"width":"0","height":"0","className":"absolute","aria-hidden":"true","children":["$","pattern",null,{"id":"ripstop","width":"9","height":"9","patternUnits":"userSpaceOnUse","children":[["$","path",null,{"d":"M9,0H0V9","fill":"none","stroke":"#16283a","strokeOpacity":".13","strokeWidth":".8"}],["$","path",null,{"d":"M0,.8H9M.8,0V9","fill":"none","stroke":"#fff","strokeOpacity":".2","strokeWidth":".7"}]]}]}],["$","$L3",null,{"children":[["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L7",null,{}],["$","main",null,{"id":"main","className":"min-h-[60vh] pt-10 md:pt-14","children":["$","div",null,{"className":"mx-auto w-full max-w-[82rem] px-5 md:px-10 ","children":[["$","h1",null,{"className":"font-display text-4xl leading-[1.05] font-bold [font-stretch:110%] md:text-5xl ","children":"This one got away"}],["$","p",null,{"className":"mt-4 text-lg","children":"There is no page at this address."}],["$","$L8",null,{"className":"inline-flex min-h-12 items-center justify-center rounded-md px-6 text-base font-semibold transition-colors disabled:pointer-events-none disabled:opacity-45 bg-ink text-white hover:bg-cobalt active:translate-y-px mt-7","href":"/shop/","children":"All kites"}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/kite-store/_next/static/chunks/07j3wi_8gbj2x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"dJF4P6gaiheTJ39MUSbbf"}
+b:C
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+18:I[27201,["$2"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"Checkout, Curlew"}],["$","meta","1",{"name":"description","content":"A concept kite store. Set the wind, see which kites fly, pick one and walk through the cart and checkout."}],["$","link","2",{"rel":"icon","href":"/kite-store/icon.svg?icon.23t0-tho6i7fl.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","3",{}]]

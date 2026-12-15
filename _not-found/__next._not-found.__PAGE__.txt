@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/kite-store/_next/static/chunks/0kzjmlh3fb8h3.js"
+3:I[30321,["$2"],"CartProvider"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[2971,["$2"],"Header"]
+7:I[22016,["$2"],""]
+8:I[2971,["$2"],"Footer"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:I[27201,["$2"],"IconMark"]
+:HL["/kite-store/_next/static/chunks/07j3wi_8gbj2x.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L6",null,{}],["$","main",null,{"id":"main","className":"min-h-[60vh] pt-10 md:pt-14","children":["$","div",null,{"className":"mx-auto w-full max-w-[82rem] px-5 md:px-10 ","children":[["$","h1",null,{"className":"font-display text-4xl leading-[1.05] font-bold [font-stretch:110%] md:text-5xl ","children":"This one got away"}],["$","p",null,{"className":"mt-4 text-lg","children":"There is no page at this address."}],["$","$L7",null,{"className":"inline-flex min-h-12 items-center justify-center rounded-md px-6 text-base font-semibold transition-colors disabled:pointer-events-none disabled:opacity-45 bg-ink text-white hover:bg-cobalt active:translate-y-px mt-7","href":"/shop/","children":"All kites"}]]}]}]],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kite-store/_next/static/chunks/07j3wi_8gbj2x.css","precedence":"next"}],["$","script","script-0",{"src":"/kite-store/_next/static/chunks/0kzjmlh3fb8h3.js","async":true}]],["$","html",null,{"lang":"en","className":"nZZgra_variable izaPfW_variable","children":["$","body",null,{"className":"font-sans antialiased","children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3","children":"Skip to content"}],["$","svg",null,{"width":"0","height":"0","className":"absolute","aria-hidden":"true","children":["$","pattern",null,{"id":"ripstop","width":"9","height":"9","patternUnits":"userSpaceOnUse","children":[["$","path",null,{"d":"M9,0H0V9","fill":"none","stroke":"#16283a","strokeOpacity":".13","strokeWidth":".8"}],["$","path",null,{"d":"M0,.8H9M.8,0V9","fill":"none","stroke":"#fff","strokeOpacity":".2","strokeWidth":".7"}]]}]}],["$","$L3",null,{"children":[["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","$L6",null,{}],["$","main",null,{"id":"main","className":"min-h-[60vh] pt-10 md:pt-14","children":["$","div",null,{"className":"mx-auto w-full max-w-[82rem] px-5 md:px-10 ","children":[["$","h1",null,{"className":"font-display text-4xl leading-[1.05] font-bold [font-stretch:110%] md:text-5xl ","children":"This one got away"}],["$","p",null,{"className":"mt-4 text-lg","children":"There is no page at this address."}],["$","$L7",null,{"className":"inline-flex min-h-12 items-center justify-center rounded-md px-6 text-base font-semibold transition-colors disabled:pointer-events-none disabled:opacity-45 bg-ink text-white hover:bg-cobalt active:translate-y-px mt-7","href":"/shop/","children":"All kites"}]]}]}]],[]]}],["$","$L8",null,{}]]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curlew: kites for the wind you have"}],["$","meta","1",{"name":"description","content":"A concept kite store. Set the wind, see which kites fly, pick one and walk through the cart and checkout."}],["$","link","2",{"rel":"icon","href":"/kite-store/icon.svg?icon.23t0-tho6i7fl.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"u":"$@19","b":"dJF4P6gaiheTJ39MUSbbf"}
+11:null
+a:300
+19:true
+a:C
+c:"$undefined"
+9:"$undefined"
+18:"$undefined"
+12:"$undefined"
